@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:47:32+08:00",
+  "fetched_at": "2026-12-05T10:52:11+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -9,32 +9,32 @@
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 19,
-  "answered": 19,
+  "requests": 18,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 77 ms"
+      "detail": "HTTP 200, 59 KB in 74 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04&from=100",
       "ok": true,
-      "detail": "HTTP 200, 46 KB in 35 ms"
+      "detail": "HTTP 200, 48 KB in 22 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 87 ms"
+      "detail": "HTTP 200, 148 KB in 32 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 51 ms"
+      "detail": "HTTP 200, 1 KB in 78 ms"
     },
     {
       "name": "Alphabet press release",
@@ -46,93 +46,87 @@
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 49 ms"
+      "detail": "HTTP 200, 156 KB in 26 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 72 ms"
+      "detail": "HTTP 200, 1 KB in 84 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 56 ms"
+      "detail": "HTTP 200, 657 KB in 59 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 41 ms"
+      "detail": "HTTP 200, 153 KB in 21 ms"
     },
     {
-      "name": "MOVADO GROUP INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/72573/000095014226003145/index.json",
+      "name": "PagerDuty, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810026000049/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 44 ms"
+      "detail": "HTTP 200, 1 KB in 37 ms"
     },
     {
-      "name": "MOVADO GROUP INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/72573/000095014226003145/eh260858771_ex9901.htm",
+      "name": "PagerDuty, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810026000049/ex991-pagerdutyq3fy27earni.htm",
       "ok": true,
-      "detail": "HTTP 200, 226 KB in 130 ms"
+      "detail": "HTTP 200, 452 KB in 263 ms"
     },
     {
-      "name": "KLX Energy Services Holdings, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1738827/000173882726000089/index.json",
+      "name": "Credo Technology Group Holding Ltd filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/index.json",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 37 ms"
+      "detail": "HTTP 200, 1 KB in 156 ms"
     },
     {
-      "name": "KLX Energy Services Holdings, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1738827/000173882726000089/0001738827-26-000089-index.htm",
+      "name": "Credo Technology Group Holding Ltd press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
       "ok": true,
-      "detail": "HTTP 200, 21 KB in 188 ms"
-    },
-    {
-      "name": "KLX Energy Services Holdings, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1738827/000173882726000089/klxcompanypresentationq3.htm",
-      "ok": true,
-      "detail": "HTTP 200, 50 KB in 43 ms"
+      "detail": "HTTP 200, 215 KB in 165 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 82 ms"
+      "detail": "HTTP 200, 3,175 KB in 45 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 68 ms"
+      "detail": "HTTP 200, 4,447 KB in 46 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 64 ms"
+      "detail": "HTTP 200, 2,745 KB in 92 ms"
     },
     {
-      "name": "MOVADO GROUP INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072573.json",
+      "name": "PagerDuty, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001568100.json",
       "ok": true,
-      "detail": "HTTP 200, 3,622 KB in 321 ms"
+      "detail": "HTTP 200, 1,882 KB in 541 ms"
     },
     {
-      "name": "KLX Energy Services Holdings, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001738827.json",
+      "name": "Credo Technology Group Holding Ltd company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001807794.json",
       "ok": true,
-      "detail": "HTTP 200, 1,211 KB in 363 ms"
+      "detail": "HTTP 200, 935 KB in 111 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000072573.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001568100.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001738827.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001807794.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -140,12 +134,11 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1568100_000156810026000049_ex991-pagerdutyq3fy27earni.htm",
+    "www.sec.gov_Archives_edgar_data_1568100_000156810026000049_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1738827_000173882726000089_0001738827-26-000089-index.htm",
-    "www.sec.gov_Archives_edgar_data_1738827_000173882726000089_index.json",
-    "www.sec.gov_Archives_edgar_data_1738827_000173882726000089_klxcompanypresentationq3.htm",
-    "www.sec.gov_Archives_edgar_data_72573_000095014226003145_eh260858771_ex9901.htm",
-    "www.sec.gov_Archives_edgar_data_72573_000095014226003145_index.json"
+    "www.sec.gov_Archives_edgar_data_1807794_000162828026076473_credoq22027ex-991.htm",
+    "www.sec.gov_Archives_edgar_data_1807794_000162828026076473_index.json"
   ]
 }
