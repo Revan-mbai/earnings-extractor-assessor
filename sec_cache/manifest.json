@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T18:52:25+08:00",
+  "fetched_at": "2026-12-11T19:06:31+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,116 +16,116 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 127 ms"
+      "detail": "HTTP 200, 59 KB in 44 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11&from=100",
       "ok": true,
-      "detail": "HTTP 200, 46 KB in 86 ms"
+      "detail": "HTTP 200, 46 KB in 143 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 158 ms"
+      "detail": "HTTP 200, 148 KB in 45 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 136 ms"
+      "detail": "HTTP 200, 1 KB in 129 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 106 ms"
+      "detail": "HTTP 200, 361 KB in 65 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 65 ms"
+      "detail": "HTTP 200, 156 KB in 17 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 118 ms"
+      "detail": "HTTP 200, 1 KB in 34 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 176 ms"
+      "detail": "HTTP 200, 657 KB in 39 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 64 ms"
+      "detail": "HTTP 200, 153 KB in 15 ms"
     },
     {
-      "name": "TREX CO INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/index.json",
+      "name": "AgEagle Aerial Systems Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 106 ms"
+      "detail": "HTTP 200, 1 KB in 54 ms"
     },
     {
-      "name": "TREX CO INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/trex-ex99_2.htm",
+      "name": "AgEagle Aerial Systems Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 190 KB in 170 ms"
+      "detail": "HTTP 200, 34 KB in 93 ms"
     },
     {
-      "name": "Vera Bradley, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/index.json",
+      "name": "SYNOPSYS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 87 ms"
+      "detail": "HTTP 200, 1 KB in 60 ms"
     },
     {
-      "name": "Vera Bradley, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/ex-99120261031.htm",
+      "name": "SYNOPSYS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 292 KB in 67 ms"
+      "detail": "HTTP 200, 287 KB in 227 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 133 ms"
+      "detail": "HTTP 200, 3,175 KB in 293 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 100 ms"
+      "detail": "HTTP 200, 4,447 KB in 89 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 143 ms"
+      "detail": "HTTP 200, 2,745 KB in 30 ms"
     },
     {
-      "name": "TREX CO INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069878.json",
+      "name": "AgEagle Aerial Systems Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000008504.json",
       "ok": true,
-      "detail": "HTTP 200, 2,432 KB in 195 ms"
+      "detail": "HTTP 200, 2,727 KB in 214 ms"
     },
     {
-      "name": "Vera Bradley, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001495320.json",
+      "name": "SYNOPSYS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000883241.json",
       "ok": true,
-      "detail": "HTTP 200, 2,649 KB in 239 ms"
+      "detail": "HTTP 200, 4,153 KB in 23 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000008504.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000883241.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001069878.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001495320.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -134,11 +134,11 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1069878_000119312526483137_index.json",
-    "www.sec.gov_Archives_edgar_data_1069878_000119312526483137_trex-ex99_2.htm",
-    "www.sec.gov_Archives_edgar_data_1495320_000162828026078294_ex-99120261031.htm",
-    "www.sec.gov_Archives_edgar_data_1495320_000162828026078294_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_8504_000149315226054770_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_8504_000149315226054770_index.json",
+    "www.sec.gov_Archives_edgar_data_883241_000119312526491035_d165275dex991.htm",
+    "www.sec.gov_Archives_edgar_data_883241_000119312526491035_index.json"
   ]
 }
