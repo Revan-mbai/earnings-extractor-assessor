@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:50:31+08:00",
+  "fetched_at": "2026-12-20T07:58:35+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,123 +16,123 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 277 ms"
+      "detail": "HTTP 200, 59 KB in 87 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19&from=100",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 220 ms"
+      "detail": "HTTP 200, 42 KB in 72 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 170 ms"
+      "detail": "HTTP 200, 148 KB in 72 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 57 ms"
+      "detail": "HTTP 200, 1 KB in 67 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 199 ms"
+      "detail": "HTTP 200, 361 KB in 105 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 133 ms"
+      "detail": "HTTP 200, 156 KB in 50 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 82 ms"
+      "detail": "HTTP 200, 2 KB in 72 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 85 ms"
+      "detail": "HTTP 200, 657 KB in 66 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 126 ms"
+      "detail": "HTTP 200, 153 KB in 44 ms"
     },
     {
-      "name": "WORTHINGTON ENTERPRISES, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/index.json",
+      "name": "KESTRA MEDICAL TECHNOLOGIES, LTD. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/index.json",
       "ok": true,
       "detail": "HTTP 200, 1 KB in 62 ms"
     },
     {
-      "name": "WORTHINGTON ENTERPRISES, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+      "name": "KESTRA MEDICAL TECHNOLOGIES, LTD. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,146 KB in 105 ms"
+      "detail": "HTTP 200, 640 KB in 72 ms"
     },
     {
-      "name": "Toll Brothers, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/index.json",
+      "name": "NATIONAL BEVERAGE CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 60 ms"
+      "detail": "HTTP 200, 2 KB in 74 ms"
     },
     {
-      "name": "Toll Brothers, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
+      "name": "NATIONAL BEVERAGE CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 130 ms"
+      "detail": "HTTP 200, 11 KB in 41 ms"
     },
     {
-      "name": "Toll Brothers, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
+      "name": "NATIONAL BEVERAGE CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
       "ok": true,
-      "detail": "HTTP 200, 465 KB in 70 ms"
+      "detail": "HTTP 200, 45 KB in 79 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 191 ms"
+      "detail": "HTTP 200, 3,175 KB in 63 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 267 ms"
+      "detail": "HTTP 200, 4,447 KB in 58 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 195 ms"
+      "detail": "HTTP 200, 2,745 KB in 56 ms"
     },
     {
-      "name": "WORTHINGTON ENTERPRISES, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
+      "name": "KESTRA MEDICAL TECHNOLOGIES, LTD. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001877184.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 337 ms"
+      "detail": "HTTP 200, 349 KB in 161 ms"
     },
     {
-      "name": "Toll Brothers, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
+      "name": "NATIONAL BEVERAGE CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000069891.json",
       "ok": true,
-      "detail": "HTTP 200, 3,766 KB in 320 ms"
+      "detail": "HTTP 200, 2,287 KB in 279 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000069891.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001877184.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -140,12 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_108516_000119312526497549_index.json",
-    "www.sec.gov_Archives_edgar_data_108516_000119312526497549_wor-ex99_1.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_0000794170-26-000118-index.htm",
-    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_index.json",
-    "www.sec.gov_Archives_edgar_data_794170_000079417026000118_tol-10312026x8kexh991.htm"
+    "www.sec.gov_Archives_edgar_data_1877184_000119312526495917_ck0001877184-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_1877184_000119312526495917_index.json",
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_0001437749-26-039529-index.htm",
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_ex_1057171.htm",
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_index.json"
   ]
 }
