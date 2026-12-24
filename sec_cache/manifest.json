@@ -1,144 +1,151 @@
 {
-  "fetched_at": "2026-12-23T09:42:03+08:00",
+  "fetched_at": "2026-12-24T09:22:35+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-08",
-    "end": "2026-12-22",
+    "start": "2026-12-09",
+    "end": "2026-12-23",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 18,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-22",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 675 ms"
+      "detail": "HTTP 200, 59 KB in 330 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-22&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23&from=100",
       "ok": true,
-      "detail": "HTTP 200, 46 KB in 686 ms"
+      "detail": "HTTP 200, 35 KB in 68 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 24 ms"
+      "detail": "HTTP 200, 148 KB in 50 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 104 ms"
+      "detail": "HTTP 200, 1 KB in 42 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 111 ms"
+      "detail": "HTTP 200, 361 KB in 156 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 16 ms"
+      "detail": "HTTP 200, 156 KB in 121 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 91 ms"
+      "detail": "HTTP 200, 2 KB in 40 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 119 ms"
+      "detail": "HTTP 200, 657 KB in 73 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 20 ms"
+      "detail": "HTTP 200, 153 KB in 19 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/index.json",
+      "name": "RH filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 172 ms"
+      "detail": "HTTP 200, 2 KB in 90 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm",
+      "name": "RH press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-ex99d2.htm",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 80 ms"
+      "detail": "HTTP 200, 1,053 KB in 58 ms"
     },
     {
-      "name": "FUELCELL ENERGY INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/index.json",
+      "name": "HOOKER FURNISHINGS Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 205 ms"
+      "detail": "HTTP 200, 1 KB in 54 ms"
     },
     {
-      "name": "FUELCELL ENERGY INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
+      "name": "HOOKER FURNISHINGS Corp filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/0001171843-26-007985-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 431 KB in 214 ms"
+      "detail": "HTTP 200, 10 KB in 64 ms"
+    },
+    {
+      "name": "HOOKER FURNISHINGS Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/exh_991.htm",
+      "ok": true,
+      "detail": "HTTP 200, 298 KB in 135 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 29 ms"
+      "detail": "HTTP 200, 3,175 KB in 32 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 23 ms"
+      "detail": "HTTP 200, 4,447 KB in 26 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 34 ms"
+      "detail": "HTTP 200, 2,745 KB in 41 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001006028.json",
+      "name": "RH company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json",
       "ok": true,
-      "detail": "HTTP 200, 1,594 KB in 185 ms"
+      "detail": "HTTP 200, 3,155 KB in 455 ms"
     },
     {
-      "name": "FUELCELL ENERGY INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json",
+      "name": "HOOKER FURNISHINGS Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001077688.json",
       "ok": true,
-      "detail": "HTTP 200, 3,124 KB in 435 ms"
+      "detail": "HTTP 200, 3,227 KB in 369 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000886128.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001006028.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001077688.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001528849.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_index.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_0001171843-26-007985-index.htm",
+    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_exh_991.htm",
+    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_index.json",
+    "www.sec.gov_Archives_edgar_data_1528849_000110465926136370_index.json",
+    "www.sec.gov_Archives_edgar_data_1528849_000110465926136370_rh-ex99d2.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_886128_000110465926138076_fcel-ex99d1.htm",
-    "www.sec.gov_Archives_edgar_data_886128_000110465926138076_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
   ]
 }
